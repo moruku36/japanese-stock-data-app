@@ -17,7 +17,7 @@ streamlit run streamlit_app.py
 
 The UI combines market overview, watchlists, portfolio summaries, symbol and theme search, moving averages, Bollinger Bands, RSI, MACD, stochastic indicators, and company fundamentals. CSV export and multiple-symbol comparisons support further analysis.
 
-Provider availability, trading hours, API behavior, and dependency versions affect results. The Japanese guide retains the full indicator descriptions, examples, troubleshooting, and recorded output. Deployment-specific notes are in the repository's Streamlit guides.
+Provider availability, trading hours, API behavior, and dependency versions affect results. The Japanese guide retains the full indicator descriptions, examples, troubleshooting, and recorded output. See the [Streamlit Cloud deployment guide (Japanese)](README_Streamlit.md) for hosting instructions.
 
 
 ## Contents
