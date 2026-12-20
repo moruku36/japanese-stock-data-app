@@ -119,6 +119,8 @@ Python・Streamlitによる日本株データ分析アプリです。テクニ�
 
 #### 1. 必要なパッケージのインストール
 
+`Dockerfile` と同じ Python 3.11 を推奨します。指定されたバージョンの NumPy と SciPy には Python 3.11 以上が必要です。
+
 ```bash
 pip install -r requirements.txt
 ```
@@ -463,7 +465,7 @@ japanese-stock-data-app/
    - 日本語フォントの設定を確認
 
 3. **パッケージのインストールエラー**
-   - Pythonのバージョンを確認（3.7以上推奨）
+   - Pythonのバージョンを確認（3.11推奨）
    - pipを最新版に更新
 
 4. **WebUIが起動しない**
