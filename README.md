@@ -6,6 +6,8 @@ A Python and Streamlit application for Japanese stock-market data, technical and
 
 ## Run locally
 
+We recommend Python 3.11 to match the `Dockerfile`. The pinned versions of NumPy and SciPy require Python 3.11 or later.
+
 ```bash
 pip install -r requirements.txt
 streamlit run streamlit_app.py
